@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Монитор подписок",
+    "slug": "subscription-monitor-mobile",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.subscriptionmonitor"
+    },
+    "android": {
+      "package": "com.yourname.subscriptionmonitor"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}

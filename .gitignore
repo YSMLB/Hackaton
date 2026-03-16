@@ -1,0 +1,25 @@
+# Общие
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Node / React Native
+node_modules/
+mobile-app/node_modules/
+mobile-app/.expo/
+mobile-app/.expo-shared/
+mobile-app/dist/
+
+# Expo cache
+.expo/
+
+# Go
+backend/bin/
+backend/tmp/
+
+# IDE
+.idea/
+.vscode/
+.cursor/
+
